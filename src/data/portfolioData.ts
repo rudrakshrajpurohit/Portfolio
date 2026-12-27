@@ -43,6 +43,7 @@ export const PROFILE = {
   githubHandle: 'github.com/rudrakshrajpurohit',
   linkedinUrl: 'https://linkedin.com/in/rudrakshrajpurohit',
   linkedinHandle: 'linkedin.com/in/rudrakshrajpurohit',
+  scholarUrl: 'https://scholar.google.com/citations?user=RKz93HwAAAAJ&hl=en',
   heroSubtext:
     'Computer Science (AI & ML) undergraduate at SRM IST and Co-founder of Foresight X Lab. Building AI/ML systems, LLM workflows, and physics-informed Digital Twins for resilient infrastructure and disaster management.',
 } as const;

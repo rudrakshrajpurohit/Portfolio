@@ -404,6 +404,14 @@ export function InteriorSections() {
                     >
                       LinkedIn
                     </a>
+                    <a
+                      href={PROFILE.scholarUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-white transition-colors hover:text-[#D4D4D4]"
+                    >
+                      Google Scholar
+                    </a>
                   </div>
                 </div>
               </div>
